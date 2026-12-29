@@ -2,6 +2,8 @@
 
 Personal blog built with Jekyll and hosted on GitHub Pages.
 
+Public site: [koukia.ca](https://koukia.ca)
+
 ## Write a new post
 Create `_posts/YYYY-MM-DD-my-title.md`:
 
