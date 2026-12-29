@@ -6,9 +6,15 @@ description: "AI can multiply activity. Clear outcomes, written specifications, 
 tags: ["Leadership", "Product & Agile", "AI"]
 ---
 
-Execution has a strange relationship with clarity.
+The planning document was ambitious.
 
-When a team is slow, leaders often respond by adding detail. More plans, more status, more requirements, more meetings. When AI makes implementation cheap, the opposite can happen: leaders provide a vague goal and expect the tools to fill in the blanks.
+It described a new workflow, a better interface, several integrations, a migration, and a small list of improvements that were clearly not small. The implementation would take a few months. The model could produce a detailed plan in minutes.
+
+The one thing missing was a clear problem.
+
+Everyone knew what the team was going to build. No one could say, in a sentence, what would be different for the customer.
+
+Execution has a strange relationship with clarity. When a team is slow, leaders often respond by adding detail. More plans, more status, more requirements, more meetings. When AI makes implementation cheap, the opposite can happen: leaders provide a vague goal and expect the tools to fill in the blanks.
 
 Both approaches create rework.
 
@@ -27,7 +33,9 @@ Good execution requires a few explicit choices:
 - What is out of scope?
 - What evidence can change our mind?
 
-The [DORA research](https://dora.dev/research/) has repeatedly emphasized fast feedback and learning in delivery. Narrow outcomes create a better feedback loop because the team can decide whether the change worked.
+The [DORA research](https://dora.dev/research/) emphasizes fast feedback and learning in delivery. Narrow outcomes create a better feedback loop because the team can decide whether the change worked.
+
+I have seen teams with a clear technical plan and no clear outcome. They finish the plan, ship the system, and spend the next quarter discovering whether anyone needed it.
 
 ## The spec is where ambiguity becomes visible
 
@@ -42,9 +50,11 @@ I look for:
 - Operational ownership.
 - A definition of done that includes the customer result.
 
-An AI assistant can help draft and challenge this. It cannot decide which tradeoff the organization is willing to accept.
+The writing is not the goal. The conversation around the writing is.
 
-The [GitHub spec-driven development guidance](https://github.com/github/spec-kit) is one example of treating specifications as executable artifacts for AI-assisted work. The important idea is not the format. It is making intent durable enough for implementation and review.
+An AI assistant can draft and challenge a specification. It cannot decide which tradeoff the organization is willing to accept.
+
+The [GitHub spec-driven development guidance](https://github.com/github/spec-kit) treats specifications as durable artifacts for AI-assisted work. The important idea is not the format. It is making intent clear enough for implementation and review.
 
 ## Narrow work to make decisions reversible
 
@@ -52,18 +62,18 @@ Large projects create the illusion that uncertainty has been resolved. A team wr
 
 Small releases do not remove uncertainty. They keep the team from paying for all of it at once.
 
-That means:
+That means shipping a thin slice before adding the broad workflow. It means using a feature flag where it changes the risk. It means choosing a temporary metric while the durable one is established. It means recording assumptions with the work.
 
-- Shipping a thin slice before adding the broad workflow.
-- Using a feature flag where it changes the risk.
-- Choosing a temporary metric while the durable one is established.
-- Recording assumptions with the work.
-- Creating a stop condition for experiments.
+The first version should answer a question, not prove that the team can build everything.
 
 ## Execution is mostly choosing
 
 AI can generate options, code, tests, and plans. Leadership remains responsible for choosing.
 
 The leader should make tradeoffs explicit enough that the team can act without waiting for a daily permission. If everything is important, the team has no outcome.
+
+I remember one project where the team removed two integrations from the plan. The room became uncomfortable. Those integrations were impressive and easy to explain.
+
+The customer did not need them yet. The system could learn without them. Removing them was the work.
 
 Execution improves when the problem gets smaller, the boundary gets clearer, and the evidence becomes observable.

@@ -12,7 +12,9 @@ Soon there will be no code. Soon every company will be an AI company. Soon softw
 
 Some of those statements are exciting. A few are true in a narrow sense. Almost none is useful without a time horizon and a set of assumptions.
 
-## Separate evidence, bets, and hype
+I spend more time on industry predictions when they affect a decision: whether to hire, how to plan a system, what to teach, or which risk to take seriously. A prediction that cannot change a decision is mostly entertainment.
+
+## Evidence is not a prediction
 
 The NIST [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) is evidence that organizations are treating AI risk as a management problem. The OWASP [Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) is evidence of recurring technical failure modes. The [DORA research](https://dora.dev/research/) gives teams a way to measure whether AI-assisted delivery improves stability and flow rather than only generation.
 
@@ -20,7 +22,7 @@ Those sources are not predictions. They describe known risks and measurable beha
 
 The more speculative claims come from leaders and researchers. Microsoft CEO Satya Nadella has argued that AI is changing application interfaces and business processes. Anthropic CEO Dario Amodei has written in [Machines of Loving Grace](https://darioamodei.com/machines-of-loving-grace) about rapid improvements in model capability and possible societal effects. OpenAI CEO Sam Altman has made long-range claims about economic transformation in [Three Observations](https://blog.samaltman.com/three-observations). Andrej Karpathy has described new forms of software development where agents participate in the loop.
 
-These are bets, not timelines we should schedule around.
+Those are bets, not timelines we should schedule around.
 
 ## What the big voices agree on
 
@@ -33,6 +35,10 @@ Despite their differences, several themes keep appearing:
 - Organizations will need new controls and operating practices.
 
 That overlap is useful. It suggests that leaders should prepare for change without assuming one specific future.
+
+The disagreement is mostly about pace and consequence. One person expects a gradual expansion of software interfaces. Another expects a rapid change in labor and the economy. A third describes a future where software itself becomes more conversational.
+
+I do not need to choose the most dramatic story. I need to know which capability remains valuable if the story is wrong.
 
 ## What I believe
 

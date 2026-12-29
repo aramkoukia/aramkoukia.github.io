@@ -6,21 +6,33 @@ description: "Mentoring is not a faster answer service. It is how experience bec
 tags: ["Leadership", "Career", "AI"]
 ---
 
-AI has made a lot of useful answers instant.
+The question arrived in a message that was almost too well formed.
 
-It can explain an algorithm, suggest a career move, summarize a design pattern, or draft a first version of a resume. That is a real benefit. It also creates a problem for mentoring: if the answer is easy to find, the conversation can become an exchange of answers instead of an exchange of perspective.
+"What should I do to become a senior engineer?"
 
-Mentoring is not the same as coaching.
+The model could give a clean answer. Own larger projects. Improve communication. Understand systems. Mentor others. The list would be reasonable and probably useful.
 
-Coaching often starts with the immediate work: help someone reason about a decision, improve a skill, or see a problem from another angle. Mentoring adds a longer horizon. It helps someone understand where they are going, how the organization works, what tradeoffs matter over time, and who can help them grow.
+It would still miss the question behind the question.
+
+What did this engineer want to own? Which opportunities were available? What did the organization reward in practice? Which gap was real and which gap was simply the standard someone had invented for the role?
+
+That is the difference between an answer and mentoring.
+
+AI has made a lot of useful answers instant. It can explain an algorithm, suggest a career move, summarize a design pattern, or draft a first version of a resume. Those benefits are real. They also create a risk: if the answer is easy to find, the conversation can become an exchange of answers instead of an exchange of perspective.
+
+## Mentoring is not coaching with a longer calendar invite
+
+Coaching often starts with the immediate work. Help someone reason about a decision, improve a skill, or see a problem from another angle. Mentoring adds a longer horizon. It helps someone understand where they are going, how the organization works, what tradeoffs matter over time, and who can help them grow.
+
+The two overlap. I have coached people in mentoring conversations and mentored people through a specific technical problem. The difference is usually the horizon, not the topic.
+
+A mentor should be able to tell a story with context that an assistant cannot reliably have.
+
+When I describe a similar situation, I do not give the polished lesson. I describe the part I misunderstood, the person I should have asked, and the decision I would make differently. Experience becomes useful when it includes uncertainty and consequence, not only the answer.
 
 ## The instant answer skips the context
 
-An engineer can ask a model how to become a senior engineer. The model can give a clean list: own larger projects, improve communication, understand systems, mentor others.
-
-That list may be true and still be useless.
-
-The useful mentoring conversation includes context that an assistant will not reliably have:
+The clean list for "how to become a senior engineer" is easy to generate. The useful conversation includes context that a tool will not have:
 
 - Which opportunities are actually available?
 - What does the organization reward in practice?
@@ -28,30 +40,29 @@ The useful mentoring conversation includes context that an assistant will not re
 - Which conflict is a skill gap and which is a mismatch in values or incentives?
 - What should they not optimize for yet?
 
-The [National Academies' work on effective mentorship](https://nap.nationalacademies.org/catalog/25568/the-science-of-effective-mentorship-in-stemm) emphasizes relationship, trust, responsiveness, and the mentee's goals. A tool can offer generic advice. A mentor helps the person interpret their situation.
+The [National Academies' work on effective mentorship](https://nap.nationalacademies.org/catalog/25568/the-science-of-effective-mentorship-in-stemm) emphasizes relationship, trust, responsiveness, and goals that belong to the mentee. A tool can offer generic advice. A mentor helps the person interpret their situation.
+
+I have seen people make good decisions after hearing the wrong advice, because the conversation helped them name what mattered. I have also seen people follow a perfectly reasonable list and become more confused. The list did not tell them which tradeoff was theirs.
 
 ## Mentoring is more than advice
 
-The most valuable part of mentoring is often not the answer. It is the set of actions around the answer:
+The most valuable part of mentoring is often not the answer. It is the set of actions around the answer.
 
-- Give a story about a similar situation, including what went badly.
-- Ask what the person believes before offering a view.
-- Help them find a safe experiment.
-- Make an introduction when they are ready.
-- Notice a capability they have not named.
-- Be honest about what you do not know.
+A mentor can give a story about a similar situation. They can ask what the person believes before offering a view. They can help find a safe experiment. They can make an introduction when the person is ready. They can notice a capability the person has not named.
 
-Sponsorship is part of this. If a senior person only gives advice, the mentee may never get access to the work that proves their ability. A mentor can create opportunity, but should not make the decision for the person.
+Sponsorship is part of this. If a senior person only gives advice, the mentee may never get access to the work that proves their ability. The mentor can create opportunity, but should not make the decision for the person.
 
-## A mentor should not become a private AI
+I try to be clear about the difference between "I would do this" and "here is what I know about the system." The first is a preference. The second is context.
+
+## Do not become a private AI
 
 It is tempting to turn mentoring into a weekly request queue: "Which company should I join?" "How do I ask for a promotion?" "What should I do about this manager?"
 
-Those questions matter, but they can crowd out the slower work of helping someone develop their own judgment.
+Those questions matter. They can also crowd out the slower work of helping someone develop their own judgment.
 
 One practice I use is to ask a mentee to bring a draft interpretation before the conversation: what they think is happening, what they have tried, and what they want to learn. We use the meeting to challenge the thinking and look at the context they may be missing.
 
-The mentor's role is not to remove uncertainty. It is to help someone move through uncertainty without becoming isolated.
+The goal is not to leave the mentee dependent on the mentor. It is to help them move through uncertainty without becoming isolated.
 
 ## Keep the relationship human
 

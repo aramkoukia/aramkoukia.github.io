@@ -6,11 +6,15 @@ description: "When everyone produces more, performance management needs to look 
 tags: ["Leadership", "Career", "AI"]
 ---
 
-At the end of a year, a manager can have a lot of evidence and still know very little.
+The dashboard was full of green.
 
-The dashboard shows pull requests, tickets, lines changed, and projects launched. AI helped almost everyone produce more. The numbers are accurate. They are not enough.
+Pull requests were up. Tickets were closed. Projects had launched. The team had used AI heavily and appeared to have had a productive year.
 
-Performance management needs to answer a harder question: what value did this person create, and how did they create it?
+The performance conversation was still difficult.
+
+Almost everyone looked good at the level of output. The manager could show that work had moved. The manager could not easily explain who had made the best decisions, who had improved the system, or who had helped other people become more effective.
+
+At the end of a year, a manager can have a lot of evidence and know very little.
 
 ## Volume is not impact
 
@@ -30,9 +34,25 @@ I look for evidence in several categories:
 
 No one category should carry the year.
 
+## The story matters
+
+A useful review should have a small number of concrete examples:
+
+- A problem they chose to address.
+- A tradeoff they made.
+- Evidence that the work mattered.
+- A moment they improved the team.
+- A gap they are actively working on.
+
+The manager should discuss patterns, not just incidents. One failed launch may be important. A pattern of avoiding hard problems or leaving fragile work behind is more important.
+
+I once reviewed a year in which one engineer had fewer pull requests than their peers. The visible volume was lower. They had helped two teams simplify an interface, caught a serious compatibility issue, and created a better review process. Their impact was not in the number of changes. It was in the decisions around the changes.
+
+That is the kind of story a manager has to make visible.
+
 ## Separate contribution from assistance
 
-AI-assisted work should not be treated as either automatically inferior or automatically superior. The relevant questions are:
+AI-assisted work should not be treated as automatically inferior or superior. The relevant questions are:
 
 - Did the person understand the result?
 - Did they validate it?
@@ -43,21 +63,23 @@ AI-assisted work should not be treated as either automatically inferior or autom
 
 The [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) emphasizes governance and measurement. Performance management needs the same discipline. It should evaluate how the person used a tool, not whether a tool appears somewhere in the evidence.
 
-## Performance conversations need a story
+An assistant can make a weak engineer look productive for a week. It cannot make the person's judgment, ownership, or collaboration sustainable.
 
-An effective review should have a small number of concrete examples:
+## Feedback should point somewhere
 
-- A problem they chose to address.
-- A tradeoff they made.
-- Evidence that the work mattered.
-- A moment they improved the team.
-- A gap they are actively working on.
+Performance management is not only a judgment at the end of a period. It should tell someone what to continue, stop, and start.
 
-The manager should discuss patterns, not just incidents. One failed launch may be important. A pattern of avoiding hard problems or leaving fragile work behind is more important.
+The feedback should not become a list of generated artifacts. It should describe behavior and impact:
 
-Feedback should also include what to start, stop, and continue. It should not become a list of generated artifacts.
+"The migration was delivered quickly. The next step is to make the operational tradeoff visible before implementation."
 
-## Fairness requires calibration
+"The design review was clear. The part that was missing was how the team would detect failure."
+
+"You helped two other engineers improve their work. That should become a deliberate part of how you lead."
+
+Specific feedback gives a person a route forward.
+
+## Calibration protects fairness
 
 The best way to make performance reviews worse is to let each manager interpret impact differently.
 
