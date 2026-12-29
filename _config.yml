@@ -8,11 +8,6 @@ author: Aram Koukia
 url: "https://koukia.ca"
 baseurl: ""
 
-# Privacy-friendly, cookie-free visitor analytics.
-# Create this domain in Plausible before expecting reports.
-plausible:
-  enabled: true
-  domain: "koukia.ca"
 # Optional: path to a square photo, e.g. /assets/img/aram.jpg. Falls back to a monogram.
 avatar:
 

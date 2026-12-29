@@ -17,9 +17,14 @@ Create `_posts/YYYY-MM-DD-my-title.md`:
     bundle exec jekyll serve
 
 ## Visitor analytics
-The site loads Plausible Analytics from `koukia.ca` by default. The domain must first be added to the
-Plausible account that owns the site. Set `plausible.enabled` to `false` in `_config.yml` or change
-`plausible.domain` if the analytics provider or domain changes.
+For a free, no-code visitor report, use the repository's GitHub Traffic view:
+
+1. Open the repository on GitHub.
+2. Select **Insights**.
+3. Select **Traffic**.
+
+GitHub reports recent repository views and clones, including popular content and referrers. It is
+limited to recent activity and does not provide a public analytics dashboard or visitor-level detail.
 
 ## Edit the profile
 The home page is the post list. Name, pronunciation, and headline for the About page live in
