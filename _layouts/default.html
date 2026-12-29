@@ -11,6 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% if site.plausible.enabled %}
+  <script defer data-domain="{{ site.plausible.domain }}" src="https://plausible.io/js/script.js"></script>
+  {% endif %}
   <script>
     (function () {
       document.documentElement.classList.add('js');
@@ -52,6 +55,7 @@
   <footer class="site-footer">
     <div class="wrap foot">
       <p>&copy; {{ 'now' | date: '%Y' }} {{ site.author }}</p>
+      <p><a href="{{ '/privacy/' | relative_url }}">Privacy</a></p>
       {% include social.html %}
     </div>
   </footer>
